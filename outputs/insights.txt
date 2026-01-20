@@ -1,0 +1,11 @@
+
+Business Insights Report
+------------------------
+Best Performing Month: Jun
+Worst Performing Month: Jan
+
+Average Sales: 16333.333333333334
+Average Profit: 6416.666666666667
+
+Correlation Between Sales & Profit:
+0.979797546466644
